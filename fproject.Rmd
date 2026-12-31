@@ -1,0 +1,15 @@
+---
+title: "Final Project"
+author: "Sara Troshani"
+date: "December 2026"
+output: html_document
+---
+
+# Econometrics Final Project
+
+## R Code and Statistical Results
+
+```{r analysis, echo=TRUE, message=FALSE, warning=TRUE}
+source("FinalProject2.R", echo = TRUE, print.eval = TRUE,
+       max.deparse.length = Inf)
+```
